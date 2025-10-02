@@ -1,0 +1,7 @@
+# Ignora pastas de cache do Python
+__pycache__/
+*.pyc
+
+# Ignora pastas de ambiente virtual
+venv/
+.venv/
